@@ -4,6 +4,7 @@ import { Colors } from '../../src/constants/Colors';
 import { Spacing, Radius } from '../../src/constants/Spacing';
 import { GlassCard } from '../../src/components/GlassCard';
 import { PrimaryButton } from '../../src/components/Buttons';
+import { Chatbot } from '../../src/components/Chatbot';
 import { MapPin, Mail, Phone } from 'lucide-react-native';
 import { SectionHeader } from '../../src/components/Typography';
 
@@ -86,6 +87,10 @@ export default function ContactScreen() {
 
         <PrimaryButton title="Send Message" loading={loading} onPress={handleSend} style={styles.sendBtn} />
       </GlassCard>
+
+      <SectionHeader title="Or Chat with AI" style={{ fontSize: 24, marginTop: Spacing.xl }} />
+      <Chatbot />
+      <View style={{ height: Spacing.xl }} />
     </ScrollView>
   );
 }
